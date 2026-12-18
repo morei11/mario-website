@@ -1,51 +1,50 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
-*{
-
-
-  font-family: "Roboto", sans-serif;
+* {
+    font-family: "Roboto", sans-serif;
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     scroll-behavior: smooth;
 }
-header{
+
+header {
     background-color: aliceblue;
     width: 100%;
     position: fixed;
     z-index: 999;
-    display:flex;
+    display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 10px 200px;
-
 }
-.logo{
+
+.logo {
     text-decoration: none;
     color: #3a6cf4;
     text-transform: uppercase;
     font-weight: 700;
     font-size: 1.9em;
-
 }
-.navigation a{
+
+.navigation a {
     color: #3a6cf4;
     text-decoration: none;
     font-size: 1.1em;
-    font-weight: 500;   
+    font-weight: 500;
     padding-left: 30px;
-
+    transition: 0.3s ease;
 }
-.navigation a:hover{
+
+.navigation a:hover {
     color: #ec0666;
-
 }
-section{
+
+section {
     padding: 100px 200px;
-
 }
-.main{
+
+.main {
     width: 100%;
     min-height: 100vh;
     display: flex;
@@ -54,13 +53,14 @@ section{
     background: url(kaser.jpg) no-repeat;
     background-size: cover;
     background-position: center;
-
 }
-.main h2{
+
+.main h2 {
     color: #26e9cf;
     font-size: 1.4em;
     font-weight: 500;
 }
+
 .main h2 span {
     display: inline-block;
     margin-top: 10px;
@@ -68,7 +68,8 @@ section{
     font-size: 3em;
     font-weight: 600;
 }
-.main h3{
+
+.main h3 {
     color: #58bff6;
     font-size: 2em;
     font-weight: 700;
@@ -76,7 +77,8 @@ section{
     margin-top: 10px;
     margin-bottom: 30px;
 }
-.main-btn{
+
+.main-btn {
     color: #ffffff;
     background-color: #267be9;
     text-decoration: none;
@@ -87,7 +89,78 @@ section{
     letter-spacing: 1px;
     border-radius: 15px;
     margin-bottom: 40px;
-
-
+    transition: 0.4s ease;
 }
 
+.main-btn:hover {
+    background-color: #1a5bb8;
+    transform: scale(1.05);
+}
+
+.social a {
+    color: #ffffff;
+    font-size: 1.7em;
+    padding-right: 25px;
+    transition: 0.3s ease;
+}
+
+.social a:hover {
+    color: #4ed0ff;
+}
+
+@media (max-width: 1023px) {
+    header {
+        padding: 12px 30px;
+    }
+
+    section, .main {
+        padding: 120px 30px 60px;
+    }
+}
+
+@media (max-width: 640px) {
+    header {
+        padding: 12px 15px;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .logo {
+        font-size: 1.5em;
+    }
+
+    .navigation {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .navigation a {
+        padding-left: 0;
+        font-size: 1em;
+    }
+
+    .main {
+        padding: 140px 20px 50px;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .main h2 {
+        font-size: 1.1em;
+    }
+
+    .main h2 span {
+        font-size: 2.1em;
+        line-height: 1.2;
+    }
+
+    .main h3 {
+        font-size: 1.2em;
+    }
+
+    .social a {
+        padding: 0 12px;
+        font-size: 1.5em;
+    }
+}
